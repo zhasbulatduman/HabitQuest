@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HabitQuest - Register</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="card auth-card">
+    <h1>Create account</h1>
+    <form id="register-form" novalidate>
+      <label for="username">Username</label>
+      <input type="text" id="username" name="username">
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email">
+      <label for="password">Password</label>
+      <input type="password" id="password" name="password">
+      <label for="confirm">Confirm password</label>
+      <input type="password" id="confirm" name="confirm">
+      <div class="error" id="error"></div>
+      <button type="submit" class="full">Register</button>
+    </form>
+    <p class="link">Already have an account? <a href="login.html">Log in</a></p>
+  </div>
+  <script src="js/api.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

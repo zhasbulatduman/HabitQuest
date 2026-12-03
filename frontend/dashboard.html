@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HabitQuest - Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="nav">
+    <a class="brand" href="dashboard.html">HabitQuest</a>
+    <div>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="profile.html">Profile</a>
+      <a href="login.html" id="logout">Log out</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section class="card">
+      <div class="stats">
+        <span>Level <span id="level">1</span></span>
+        <span>Streak: <span id="streak">0</span> days</span>
+      </div>
+      <div class="xp-bar"><div class="xp-fill" id="xp-fill"></div></div>
+      <small id="xp-text"></small>
+    </section>
+
+    <section class="card">
+      <h2 id="form-heading">Add habit</h2>
+      <form id="add-form" class="add-form" novalidate>
+        <input type="text" id="habit-title" maxlength="60" aria-label="Habit title" placeholder="e.g. Drink 2 L of water">
+        <select id="habit-difficulty" aria-label="Difficulty">
+          <option value="easy">Easy (10 XP)</option>
+          <option value="medium">Medium (20 XP)</option>
+          <option value="hard">Hard (30 XP)</option>
+        </select>
+        <button type="submit" id="submit-button">Add</button>
+        <button type="button" id="cancel-button" class="secondary" hidden>Cancel</button>
+      </form>
+      <div class="error" id="error"></div>
+    </section>
+
+    <section class="card">
+      <h2>Today's habits</h2>
+      <div id="habit-list"></div>
+    </section>
+  </main>
+  <script src="js/api.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

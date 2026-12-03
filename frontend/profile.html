@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HabitQuest - Profile</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="nav">
+    <a class="brand" href="dashboard.html">HabitQuest</a>
+    <div>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="profile.html">Profile</a>
+      <a href="login.html" id="logout">Log out</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section class="card profile-head">
+      <div class="avatar" id="avatar"></div>
+      <div>
+        <h2 data-field="username"></h2>
+        <span class="muted" data-field="email"></span>
+      </div>
+    </section>
+    <section class="tiles">
+      <div class="card tile"><strong data-field="level">-</strong>Level</div>
+      <div class="card tile"><strong data-field="totalXp">-</strong>Total XP</div>
+      <div class="card tile"><strong data-field="bestStreak">-</strong>Best streak</div>
+    </section>
+    <section class="card row"><span>Habits completed</span><strong data-field="completed">-</strong></section>
+    <section class="card row"><span>Active habits</span><strong data-field="activeHabits">-</strong></section>
+    <div class="error" id="error"></div>
+  </main>
+  <script src="js/api.js"></script>
+  <script src="js/profile.js"></script>
+</body>
+</html>
